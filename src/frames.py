@@ -8,13 +8,6 @@ def prepare_frame_cache(
     size: tuple[int, int] = (22, 22),
     filename_prefix: str | None = None,
 ) -> list[str]:
-    """
-    Берёт PNG кадры из frames_dir, ресайзит до size и сохраняет в cache_dir.
-    Возвращает список путей к закэшированным кадрам (в правильном порядке).
-
-    filename_prefix: если задан (например "heart_"), берём только файлы,
-    начинающиеся с этого префикса.
-    """
     frames_path = Path(frames_dir)
     if not frames_path.exists():
         raise RuntimeError(f"Frames directory not found: {frames_dir}")
