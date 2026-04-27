@@ -2,3 +2,7 @@ frames/
 __pycache__/
 *.pyc
 .DS_Store
+
+venv/
+src/venv/
+.venv/
